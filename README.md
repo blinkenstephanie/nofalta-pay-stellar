@@ -1,7 +1,7 @@
 # NoFalta Pay on Stellar (Soroban)
 
 - **Public repository:** https://github.com/blinkenstephanie/nofalta-pay-stellar
-- **Live web demo (GitHub Pages):** https://blinkenstephanie.github.io/nofalta-pay-stellar/
+- **Live web demo (GitHub Pages):** https://nofalta.com/cryptopay
 
 > **Stellar Hacks: Full Orbit (Dec 2026) Submission**  
 > An **additive POS crypto-payment & inventory-driven programmable incentive layer** built natively on Stellar Soroban.
