@@ -1,0 +1,6 @@
+sku_code,name,category,unit_price_eur,stock_units,daily_turnover,days_to_expiry
+SKU-IPA-042,Craft IPA 500ml (Overstock),Beverages,6.50,94,8,5
+SKU-JAMON-09,Iberico Ham Platter (Happy Hour),Tapas,16.00,28,6,3
+SKU-SANGRIA-11,House Sangria Pitcher,Beverages,14.00,35,5,2
+SKU-TORTILLA-03,Spanish Tortilla Slice,Tapas,4.50,40,14,1
+SKU-VERMOUTH-07,Artisan Vermouth Reserve,Spirits,9.00,52,3,90

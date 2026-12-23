@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AgoraExport merchant="Tapas Sol Madrid" posVersion="AgoraPOS 8.4" exportedAt="2026-12-23T02:30:00Z">
+  <Inventory>
+    <Item>
+      <SkuCode>SKU-IPA-042</SkuCode>
+      <Name>Craft IPA 500ml (Overstock)</Name>
+      <Category>Beverages</Category>
+      <UnitPriceEur>6.50</UnitPriceEur>
+      <StockUnits>94</StockUnits>
+      <DailyTurnover>8</DailyTurnover>
+      <DaysToExpiry>5</DaysToExpiry>
+    </Item>
+    <Item>
+      <SkuCode>SKU-JAMON-09</SkuCode>
+      <Name>Iberico Ham Platter (Happy Hour)</Name>
+      <Category>Tapas</Category>
+      <UnitPriceEur>16.00</UnitPriceEur>
+      <StockUnits>28</StockUnits>
+      <DailyTurnover>6</DailyTurnover>
+      <DaysToExpiry>3</DaysToExpiry>
+    </Item>
+    <Item>
+      <SkuCode>SKU-RIOJA-19</SkuCode>
+      <Name>Rioja Reserva 2019 Bottle</Name>
+      <Category>Wine</Category>
+      <UnitPriceEur>24.00</UnitPriceEur>
+      <StockUnits>42</StockUnits>
+      <DailyTurnover>2</DailyTurnover>
+      <DaysToExpiry>180</DaysToExpiry>
+    </Item>
+    <Item>
+      <SkuCode>SKU-PAELLA-02</SkuCode>
+      <Name>Seafood Paella (2 pax)</Name>
+      <Category>Mains</Category>
+      <UnitPriceEur>32.00</UnitPriceEur>
+      <StockUnits>15</StockUnits>
+      <DailyTurnover>12</DailyTurnover>
+      <DaysToExpiry>1</DaysToExpiry>
+    </Item>
+    <Item>
+      <SkuCode>SKU-CHURRO-05</SkuCode>
+      <Name>Churros &amp; Hot Chocolate</Name>
+      <Category>Desserts</Category>
+      <UnitPriceEur>5.50</UnitPriceEur>
+      <StockUnits>60</StockUnits>
+      <DailyTurnover>18</DailyTurnover>
+      <DaysToExpiry>2</DaysToExpiry>
+    </Item>
+  </Inventory>
+</AgoraExport>

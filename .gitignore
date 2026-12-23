@@ -1,0 +1,15 @@
+# Rust / Soroban build outputs
+/target
+**/*.rs.bk
+
+# Frontend dependencies & build outputs
+frontend/node_modules
+frontend/dist
+frontend/.vite
+
+# Environment & local secrets
+.env
+.env.local
+*.pem
+*.key
+.DS_Store
